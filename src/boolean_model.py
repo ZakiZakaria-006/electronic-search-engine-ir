@@ -29,7 +29,6 @@ class BooleanRetrievalEngine:
                 if stemmed:
                     normalized_parts.extend(stemmed)
 
-        # Sisipkan implisit AND jika dua operand bersebelahan
         final_tokens = []
         operators = {"AND", "OR"}
         for tok in normalized_parts:

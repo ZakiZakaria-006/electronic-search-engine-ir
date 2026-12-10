@@ -13,9 +13,7 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
-# ---------------------------------------------------------------------------
-# INISIALISASI STATE TEMA & NAVIGASI
-# ---------------------------------------------------------------------------
+
 if "dark_mode" not in st.session_state:
     st.session_state["dark_mode"] = False
 if "active_page" not in st.session_state:
@@ -40,9 +38,7 @@ except FileNotFoundError:
     )
     st.stop()
 
-# ---------------------------------------------------------------------------
-# SIDEBAR NAVIGATION & THEME SWITCHER (GAYA ADMINEX)
-# ---------------------------------------------------------------------------
+
 with st.sidebar:
     st.markdown(
         """
@@ -97,9 +93,7 @@ with st.sidebar:
         unsafe_allow_html=True,
     )
 
-# ---------------------------------------------------------------------------
-# PALET WARNA DINAMIS (LIGHT MODE / DARK MODE)
-# ---------------------------------------------------------------------------
+
 is_dark = st.session_state["dark_mode"]
 
 if is_dark:
@@ -519,9 +513,6 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-# ===========================================================================
-# HALAMAN 1: PENCARIAN PRODUK (CATALOG GRID & LIST VIEW)
-# ===========================================================================
 if page == "Pencarian Produk":
     with st.container(border=True):
         top_info, top_reset = st.columns([5, 1])
@@ -693,9 +684,7 @@ if page == "Pencarian Produk":
             with metric_col:
                 st.metric(f"Live P@{len(results_df)}", f"{live_p_at_k:.2f}")
 
-# ===========================================================================
-# HALAMAN 2: DEMO PREPROCESSING
-# ===========================================================================
+
 elif page == "Demo Preprocessing":
     sample_docs = {
         "Input bebas (Custom)": "Promo!! Vacum Cleaner Portable 8 kg Wireless Murah COD",
@@ -732,9 +721,7 @@ elif page == "Demo Preprocessing":
                 with right:
                     st.write(value)
 
-# ===========================================================================
-# HALAMAN 3: VALIDASI MODEL
-# ===========================================================================
+
 elif page == "Validasi Model":
     st.latex(r"w_{t,d} = (1 + \log_{10}(tf_{t,d})) \times \log_{10}(N / df_t)")
     val_query = st.text_input("Query validasi", value="setrika uap")
@@ -776,9 +763,7 @@ elif page == "Validasi Model":
             st.markdown("#### Ringkasan Perbandingan Skor")
             st.dataframe(pd.DataFrame(summary_rows), use_container_width=True, hide_index=True)
 
-# ===========================================================================
-# HALAMAN 4: EVALUASI SISTEM
-# ===========================================================================
+
 elif page == "Evaluasi Sistem":
     vsm_eval_df, bool_eval_df = run_full_evaluation(df, vsm_engine, bool_engine)
 
