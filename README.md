@@ -2,7 +2,7 @@
 
 Aplikasi *search engine* berbasis **Vector Space Model (TF-IDF + Cosine Similarity)** dan **Boolean Retrieval** untuk mencari produk elektronik dari katalog Shopee Mall Indonesia. Dibangun dengan Python dan Streamlit sebagai project mata kuliah Information Retrieval.
 
-🔗 **Demo:** [electronic-search-engine-ir.streamlit.app](https://electronic-search-engine-ir-gxkwfpwy26lrrfwnjxxrbb.streamlit.app/)
+🔗 **Demo:** (Ganti ke mode gelap (dark mode) untuk hasil yang lebih memuaskan) [electronic-search-engine-ir.streamlit.app](https://electronic-search-engine-ir-gxkwfpwy26lrrfwnjxxrbb.streamlit.app/)
 
 ---
 
